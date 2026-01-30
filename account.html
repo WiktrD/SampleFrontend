@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moje Konto - Achievements Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+<header>
+    <h1>Achievements Manager</h1>
+    <button class="logout-button" onclick="window.location.href='index.html'">Wyloguj</button>
+</header>
+<main>
+    <div class="account-info">
+        <h2>Witaj, Użytkowniku!</h2>
+        <div class="account-stats-grid">
+            <div class="stat-box">
+                <div class="stat-icon">🏆</div>
+                <div class="stat-label">Osiągnięcia</div>
+                <div class="stat-value">124</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-icon">⏱️</div>
+                <div class="stat-label">Czas gry</div>
+                <div class="stat-value">358 h</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-icon">📈</div>
+                <div class="stat-label">Średni postęp</div>
+                <div class="stat-value">67%</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-icon">✅</div>
+                <div class="stat-label">Ukończone gry</div>
+                <div class="stat-value">7</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-icon">🎮</div>
+                <div class="stat-label">Gry z osiągnięciami</div>
+                <div class="stat-value">85%</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-icon">🕓</div>
+                <div class="stat-label">Śr. czas na grę</div>
+                <div class="stat-value">14h 35min</div>
+            </div>
+        </div>
+        <div class="filters-sort">
+            <button class="icon-button">
+                <i class="fas fa-filter"></i>
+            </button>
+            <button class="icon-button">
+                <i class="fas fa-sort"></i>
+            </button>
+            <button class="icon-button">
+                <i class="fas fa-search"></i>
+            </button>
+        </div>
+        <br>
+        <ul class="game-list">
+            <li>
+                <a href="game.html" class="game-entry">
+                    <img class="game-icon" src="icons/cp27.ico" alt="Cyberpunk 2077">
+                    <div class="game-info">
+                        Cyberpunk 2077
+                    </div>
+                    <div class="progress-text">
+                        60%
+                    </div>
+                    <div class="progress-overlay" data-progress="60"></div>
+                </a>
+            </li>
+            <li>
+                <a href="game.html" class="game-entry">
+                    <img class="game-icon" src="icons/wit.png" alt="wiedzmin">
+                    <div class="game-info">
+                        The Witcher 3
+                    </div>
+                    <div class="progress-text">
+                        40%
+                    </div>
+                    <div class="progress-overlay" data-progress="40"></div>
+                </a>
+            </li>
+        </ul>
+    </div>
+</main>
+</body>
+
+<footer>
+    <p>© 2025 Achievements Manager. Wszelkie prawa zastrzeżone. Stworzono przez Wiktor Dzik.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</html>

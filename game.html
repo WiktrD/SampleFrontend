@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberpunk 2077 - Osiągnięcia</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+<header>
+    <h1>Achievements Manager</h1>
+    <button class="logout-button" onclick="window.location.href='index.html'">Wyloguj</button>
+
+</header>
+<main>
+    <div class="game-info">
+        <div class="back-navigation">
+        <button class="back-button" onclick="window.location.href='account.html'">← Wróć do konta</button>
+        </div>
+        <img class="game-icon" src="icons/cp27.ico" alt="Cyberpunk 2077">
+        <h2>Cyberpunk 2077</h2>
+        <div class="game-stats">
+            <div class="stat-box">
+                <div class="stat-icon">🏆</div>
+                <div class="stat-label">Osiągnięcia</div>
+                <div class="stat-value">36 / 60</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-icon">⏱️</div>
+                <div class="stat-label">Czas gry</div>
+                <div class="stat-value">27 h</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-icon">📈</div>
+                <div class="stat-label">Postęp</div>
+                <div class="stat-value">60%</div>
+            </div>
+        </div>
+        <div class="progress-bar">
+            <div class="progress" data-progress="60"></div>
+        </div>
+        <h3>Osiągnięcia</h3>
+        <ul>
+            <li class="achievement-entry">
+                <img class="achievement-icon" src="icons/fool.webp" alt="o1">
+
+
+                <div class="achievement-details">
+                    <a href="achievment.html">Głupiec: Ukończone</a>
+                    <p class="achievement-description">Zostań najemnikiem.</p>
+                </div>
+                <button class="favorite-button">&#9734;</button>
+            </li>
+            <li class="achievement-entry">
+                <img class="achievement-icon-unfinished" src="icons/law.webp" alt="o1">
+                <div class="achievement-details">
+                    <a href="achievment.html">Prawo to ja: Niezdobyte</a>
+                    <p class="achievement-description">
+                        Ukończ wszystkie aktywności z kategorii „Podejrzenie Cyberpsychozy”.
+                    </p>
+                </div>
+                <button class="favorite-button">&#9734;</button>
+            </li>
+        </ul>
+    </div>
+</main>
+</body>
+<footer>
+    <p>© 2025 Achievements Manager. Wszelkie prawa zastrzeżone. Stworzono przez Wiktor Dzik.</p>
+</footer>
+
+</html>

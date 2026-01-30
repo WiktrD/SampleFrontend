@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Osiągnięcie: Ukończone</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+<header>
+    <h1>Achievements Manager</h1>
+    <button class="logout-button" onclick="window.location.href='index.html'">Wyloguj</button>
+
+</header>
+<main>
+    <div class="achievement-info">
+        <div class="back-navigation">
+            <button class="back-button" onclick="window.location.href='game.html'">← Wróć do gry</button>
+            <button class="back-button" onclick="window.location.href='account.html'">← Wróć do konta</button>
+        </div>
+        <img class="achievement-icon" src="icons/fool.webp" alt="o1">
+        <h2>Głupiec: Ukończone</h2>
+        <p>Zostań najemnikiem.</p>
+
+        <div class="comment-section">
+            <textarea id="comment-input" placeholder="Dodaj komentarz..."></textarea>
+            <button id="add-comment-button">Dodaj komentarz</button>
+        </div>
+        <div class="category-section">
+            <button id="fav-button" class="category-button">Skategoryzuj: Ulubione</button>
+            <button id="ignore-button" class="category-button">Skategoryzuj: Ignorowane</button>
+
+        </div>
+    </div>
+</main>
+
+<div class="comments-display">
+    <h3>Komentarze:</h3>
+    <ul id="comments-list">
+        <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In tempor luctus velit. Integer vitae laoreet massa. Vivamus tristique luctus libero ut accumsan. </li>
+        <li>zrobię razem z osiągnięciem 2</li>
+    </ul>
+</div>
+</body>
+<footer>
+    <p>© 2025 Achievements Manager. Wszelkie prawa zastrzeżone. Stworzono przez Wiktor Dzik.</p>
+</footer>
+
+</html>
